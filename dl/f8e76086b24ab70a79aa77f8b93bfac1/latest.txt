@@ -1,7 +1,9 @@
-zhAxdtyNEE/q3Qb/7j0WxxSPznjVD7LZGJ3+ZkjES648Mr7s3encIqCfQgORFszfONdm0y6Y3ofNBU62ualIDw==
+nmRHMtoFwSqbP6MTU58IU2pqKQ9ffl3als8zct1Q/A2qdsxY09iDSDpzRreYeCC6lnDZh87EU6qPfb3QZm2cCA==
 grindtracker-update-v1
-version 0.4.1-test555
-build 555
-file GrindTracker-0.4.1-test555.jar
-note Test release for the update popup.
-note Close Minecraft before replacing the JAR.
+version 0.5.0
+build -1
+file GrindTracker-0.5.0.jar
+note * Major speed improvements
+note * Added support for boosters
+note * Added seasonal acollection
+note Recommended to
