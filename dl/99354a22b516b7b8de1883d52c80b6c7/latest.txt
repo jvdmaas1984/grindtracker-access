@@ -1,0 +1,9 @@
+2bRT0Q/pgtlvIXu+6uiqnp7ca2fEH6uYmAqjghm9ZD0XwA5vNGshwlYR1O+qGsBO9M6qOq/aCJmbEaQ2pHjhBQ==
+grindtracker-update-v1
+version 0.5.0
+build -1
+file GrindTracker-0.5.0.jar
+note * Major speed improvements
+note * Added support for boosters
+note * Added seasonal acollection
+note Recommended to update (remove/disbale old jar & copy new jar to mod directory.
