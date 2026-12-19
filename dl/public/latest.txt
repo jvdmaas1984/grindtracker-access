@@ -1,0 +1,9 @@
+e5+BDFzoYiWT5Fn/dBx7o2w8hQ1FUSWUYfxVSQvGESboZxroorDgHqjlRe7Y+liFcUmbGJPCL0yIn29ENTl+BQ==
+grindtracker-update-v1
+version 0.5.1-test648
+build 648
+file GrindTracker-0.5.1-test648.jar
+note New: One download for everyone: no personal copy needed, it works on any account right away
+note New: Track shoveling in the Realm and the Overworld, with the abilities of the seasonal shovels, next to fishing, mining, farming, logging, mobs and the Tomb
+note New: Report a problem from inside the game (Settings, or /gtreport)
+note Changed: The update popup downloads the newest version directly
