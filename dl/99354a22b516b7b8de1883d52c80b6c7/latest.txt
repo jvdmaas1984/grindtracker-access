@@ -1,9 +1,8 @@
-nkgTHyw3tiJ/7k6x4vve8C7OSPlv6c37LDXc1XcZPGCXpHaorxJW2rJj4P6KBbvlS6IQX7pM/ytpzDMr3VzfBQ==
+FG9ewSsQEoqrauN/yQBGO8ixpvqZJuRtUUPEXDNVqM/7bPSlNZwnL22ongblZTmhaIPMrl4prFibVNwBSlpyBQ==
 grindtracker-update-v1
-version 0.5.1-test615
-build 615
-file GrindTracker-0.5.1-test615.jar
-note * Added (basic) support for Sun Crate
-note * Fixed shards Realm
-note * Added (basic) support for most shovels in Realm
-note * Some other optimalizations.
+version 0.5.1-test646
+build 646
+file GrindTracker-0.5.1-test646.jar
+note * Added support for more shovels (incl Jolly/Grinch)
+note * Added easy bug reporting (settings -> settings)
+note * Fixed Multiple Bugs / Issues.
