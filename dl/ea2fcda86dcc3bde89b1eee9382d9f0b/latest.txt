@@ -1,8 +1,11 @@
-FG9ewSsQEoqrauN/yQBGO8ixpvqZJuRtUUPEXDNVqM/7bPSlNZwnL22ongblZTmhaIPMrl4prFibVNwBSlpyBQ==
+6jBF03+8Hin7fWnUGMuUsTLfGErGsxBEKooapO8/tRk7LfaPezxrSrIAxWW3IgEWwbxGw5IPnyGCU49FdeiLBA==
 grindtracker-update-v1
-version 0.5.1-test646
-build 646
-file GrindTracker-0.5.1-test646.jar
-note * Added support for more shovels (incl Jolly/Grinch)
-note * Added easy bug reporting (settings -> settings)
-note * Fixed Multiple Bugs / Issues.
+version 0.6.1-test691
+build 691
+file GrindTracker-0.6.1-test691.jar
+note * Added Event timers / alerts
+note * Added Card loot specification
+note * Improved balance tracking
+note * Added Rune Highlighter (thanks Woohaah)
+note * Reporting Bugs allow u to attach last made screenshot.
+note Sorry for having to update a lot, I have been addressing / finishing a lot of things.
