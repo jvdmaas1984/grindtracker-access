@@ -1,11 +1,15 @@
-6jBF03+8Hin7fWnUGMuUsTLfGErGsxBEKooapO8/tRk7LfaPezxrSrIAxWW3IgEWwbxGw5IPnyGCU49FdeiLBA==
+oeOpmA/JixEvQTwbGGGR2fAQQacuQc8qNJyC/AjoRt+COFgRVJ2dF4NOyxUouXPVk1Yp1qhkKs1bMfCsLSPODA==
 grindtracker-update-v1
-version 0.6.1-test691
-build 691
-file GrindTracker-0.6.1-test691.jar
-note * Added Event timers / alerts
-note * Added Card loot specification
-note * Improved balance tracking
-note * Added Rune Highlighter (thanks Woohaah)
-note * Reporting Bugs allow u to attach last made screenshot.
-note Sorry for having to update a lot, I have been addressing / finishing a lot of things.
+version 0.6.1-test730
+build 730
+file GrindTracker-0.6.1-test730.jar
+note **GrindTracker 0.6.1**
+note - New: Dungeons tab with all your runs, coins per hour and run comparison
+note - New: Stats tab with your income, active time and records
+note - New: My collection redesigned, with a Showcase and an Album
+note - New: See who pulled a seasonal and when, in its tooltip
+note - New: Share stats and screenshots to your own Discord channel
+note - New: Named tests to compare two setups per hour
+note - Improved: Real icons for every seasonal, faster pages, more Overview cards
+note - Fixed: Missed Gold Shards and loot from dungeons, Realm, Tomb and backpacks
+note - Fixed: Seasonals that were not recognised or had no tier
