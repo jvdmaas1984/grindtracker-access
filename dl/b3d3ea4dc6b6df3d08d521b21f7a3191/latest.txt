@@ -1,0 +1,22 @@
+1hteb97S+wpYN6xtKjJpEwEMRKwMGf0wUC4y/xXD/MYipwu769S1fcWS/5icJUiRmfjWwEEFE+vQbsUwZPTNBQ==
+grindtracker-update-v1
+version 0.6.1-test752
+build 752
+file GrindTracker-0.6.1-test752.jar
+note **Fixed**
+note • Mining money, blocks and ores
+note • Money and EXP from opened pouches
+note • Boosters from the Oni rod and extra fish from the Bone rod
+note **New**
+note • Stats page with trends, records, milestones and an activity calendar
+note • Your chest shop, /sell and fish pond sales as their own money sources
+note • Sweet Berries and Glow Berries
+note • See who pulled a seasonal and when
+note • The mod checks for updates every hour, and warns you when something is not being counted
+note **Improved**
+note • Money goes up live while you grind
+note • Faster start and less memory with a long history
+popup start
+chat off
+bar off
+force no
