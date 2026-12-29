@@ -1,0 +1,14 @@
+X69sLx2lHXZzqTAbP7rJ8zcGnE1HlkI5BuG8wWpLiYmbPPVgpnyzW4lvypp1LAzj6wzP734iC/OFHwl1f0eyCA==
+grindtracker-update-v1
+version 0.6.1-test779
+build 779
+file GrindTracker-0.6.1-test779.jar
+note Please update! 
+note Fixed: Bid War sales and redeemed XP bottles no longer count for your tool
+note Fixed: All-time Blocks could be too high with some pickaxes
+popup 24
+chat once
+bar on
+bartext Please update - major bug fixes
+chattext Please update your GrindTracker
+force yes
